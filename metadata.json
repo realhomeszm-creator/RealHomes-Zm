@@ -1,0 +1,7 @@
+{
+  "name": "RealHomes Zambia",
+  "description": "The premier real estate marketplace for Zambia, featuring student housing, rentals, and sales with AI-powered descriptions and mortgage tools.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
